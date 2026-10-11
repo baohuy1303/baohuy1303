@@ -7,6 +7,7 @@
 ### 🚀 Projects:
 📈 [LLM Usage Tracker for Shared APIs](https://github.com/baohuy1303/llm-usage-tracker) : Track token usage, cost, and enforce budget with real-time dashboards and metrics made in Go. <br/>
 📚 [Autonomous Scholar Agent](https://github.com/baohuy1303/tru-study) : Multi-agents that do homework for you - Winner Boeing TruHacks 2026 - Made in 48 hours <br/>
+🎓 [Office Hour Queue](https://ohq.hbhuy.me/) : Real time office hour queue - Deployed with Azure and Terraform <br/>
 ⚙️ [Production multi-tenant](https://github.com/baohuy1303/task-manager-jetzy) : Made a backend optimized for speed - Learning project <br/>
 
 Other projects: 🎓 [Degree Planner Agent](https://github.com/baohuy1303/trudegree) - ⌨️ [Multimodal Latex Editor](https://github.com/baohuy1303/voice2latex) - 💰 [Raffle AI Marketplace](https://github.com/baohuy1303/wiwi-main) - 📋 [Gradvisor](https://score-aim-results-tracker.onrender.com/)<br/> <br/>
